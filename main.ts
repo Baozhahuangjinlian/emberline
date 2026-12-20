@@ -1,9 +1,11 @@
-// EMBERLINE entry (Node 22, standard library only): a dusk wildfire water-bomber
-// campaign in game/ (static files, desktop Chrome, no network, no build step) —
-// 9 sorties, 27 stages, 14 refits, 36 feats; scoop Lake Sorrow, drop on the fire
-// line, keep 44 houses standing while fire and containment race. This program
-// copies game/ and screenshots/ to /output and writes /output/dossier.json with
-// the vendored make.fun library. Serve locally with `node serve.ts`.
+// EMBERLINE, entered for make.fun's flight-game bounty (Node 22, stdlib only).
+// The playable game lives in game/ as static files for desktop Chrome: no
+// network requests and no build step. You fly Tanker 09 through 9 sorties and
+// 27 stages over the Cinderpine valley, scooping Lake Sorrow and dropping on
+// the fire line so 44 houses are still standing at dark, with 14 refits and
+// 36 feats along the way. Running this file copies game/ and screenshots/ to
+// /output and writes dossier.json through the vendored make.fun library;
+// `node serve.ts` serves the game locally for play-testing.
 //
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
